@@ -1,5 +1,5 @@
 # Weekly currency bias for NewsBiasEA (demo account only)
-# Week of 2026-11-23 | Generated 2026-11-22 19:20 UTC (weekly rebuild)
+# Week of 2026-11-23 | Reviewed 2026-11-24 06:58 UTC (daily review)
 # Biases expire Wednesday 20:00 UTC: no new entries in thin US Thanksgiving trade Thu-Fri
 # Scorecard (-2 weakest .. +2 strongest):
 #   USD +2  December Fed hike ~99% priced, minutes hawkish, DXY 103.84 (4th weekly gain), safe-haven bid in AI selloff; PCE Wed
@@ -9,7 +9,7 @@
 #   GBP -1  GBP/USD ~1.308 near one-year low, BoE December vs February debate
 #   EUR -1  EUR/USD 1.0968, lowest since April 2025, but an ECB December hike limits the downside; S&P review of France Fri
 #   NZD -2  ~0.551 near 2020 lows, election final count Fri 27 Nov, speculative shorts extreme
-#   AUD -2  Jobs -43.5k and unemployment 4.9% killed RBA hikes, rate-cut talk, AUD/USD ~0.666; CPI Wed
+#   AUD -2  Flash PMI 46.1 (23 Nov), fastest contraction in five years, after jobs -43.5k; AUD/USD ~0.663; CPI Wed
 #
 # BIAS;symbol;BUY/SELL/NONE;conviction 1-2;valid until (UTC)
 BIAS;AUDUSD;SELL;1;2026.11.25 20:00
@@ -18,9 +18,6 @@ BIAS;NZDUSD;NONE;0;2026.11.25 20:00
 BIAS;USDJPY;NONE;0;2026.11.25 20:00
 #
 # EVENT;time (UTC);currency or ALL;description  (no entries 30 min either side)
-EVENT;2026.11.23 08:30;EUR;Germany flash PMIs (Nov)
-EVENT;2026.11.23 09:00;EUR;Eurozone flash PMIs (Nov)
-EVENT;2026.11.23 14:45;USD;US flash PMIs (Nov)
 EVENT;2026.11.24 09:00;EUR;German Ifo (Nov)
 EVENT;2026.11.24 15:00;USD;US consumer confidence (Nov)
 EVENT;2026.11.25 00:30;AUD;Australia CPI (Oct)
