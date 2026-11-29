@@ -1,22 +1,23 @@
 # Weekly currency bias for NewsBiasEA (demo account only)
-# Week of 2026-11-23 | Reviewed 2026-11-25 06:58 UTC (daily review)
-# Biases expire Wednesday 20:00 UTC: no new entries in thin US Thanksgiving trade Thu-Fri
+# Week of 2026-11-30 | Generated 2026-11-29 19:20 UTC (weekly rebuild)
 # Scorecard (-2 weakest .. +2 strongest):
-#   USD +2  Consumer confidence 103.3, 15-month high (24 Nov), DXY near 19-month high; PCE today
-#   JPY  0  USD/JPY 158.5-159.7 at the intervention line, BoJ December hike expected (61 of 71 economists)
-#   CHF  0  Safe haven, little fresh news
-#   CAD  0  BoC on hold watch, oil fell 3.8% to ~92 dollars
-#   GBP -1  GBP/USD ~1.308 near one-year low, BoE December vs February debate
-#   EUR -1  EUR/USD 1.0968, lowest since April 2025, but an ECB December hike limits the downside; S&P review of France Fri
-#   NZD -2  ~0.551 near 2020 lows, election final count Fri 27 Nov, speculative shorts extreme
-#   AUD -1  October CPI 4.9% vs 4.8%, trimmed mean 3.8% (25 Nov) revives RBA hike risk, AUD at weekly high; downgraded to no trade
+#   USD +1  Core PCE 3.3% vs 3.2% (25 Nov), December Fed hike almost fully priced, DXY 104.04 (5th weekly gain); December seasonality usually USD-negative; payrolls Fri (~90k)
+#   CHF +1  Swiss CPI above SNB forecast, December seasonality favours CHF (MUFG short USD/CHF)
+#   JPY +1  Tokyo core inflation fastest in 16 months, BoJ December hike likely, USD/JPY ~159.5 at intervention line
+#   CAD +1  December BoC hike ~85% priced
+#   GBP  0  GBP/USD 1.3124, steady week
+#   AUD  0  Hot October CPI (4.9%) vs weak jobs, RBA expected to hold 8 Dec, AUD/USD ~0.667 off one-year low
+#   NZD -1  Election uncertainty resolved, but weak jobs and split RBNZ
+#   EUR -1  EUR/USD 1.0935, below 1.10 for the first time since April 2025; ECB December hike is the base case and caps the downside; flash HICP Tue
 #
 # BIAS;symbol;BUY/SELL/NONE;conviction 1-2;valid until (UTC)
-BIAS;AUDUSD;NONE;0;2026.11.25 20:00
-BIAS;EURUSD;SELL;1;2026.11.25 20:00
-BIAS;NZDUSD;NONE;0;2026.11.25 20:00
-BIAS;USDJPY;NONE;0;2026.11.25 20:00
+BIAS;EURUSD;SELL;1;2026.12.04 20:00
+BIAS;USDJPY;NONE;0;2026.12.04 20:00
 #
 # EVENT;time (UTC);currency or ALL;description  (no entries 30 min either side)
-EVENT;2026.11.25 13:30;USD;US PCE (Oct), Q3 GDP 2nd estimate, durable goods, jobless claims
-EVENT;2026.11.25 19:00;USD;Fed Beige Book
+EVENT;2026.11.30 13:00;EUR;Germany flash CPI (Nov)
+EVENT;2026.12.01 10:00;EUR;Eurozone flash HICP (Nov)
+EVENT;2026.12.01 15:00;USD;US ISM manufacturing (Nov) and JOLTS (Oct)
+EVENT;2026.12.02 13:15;USD;US ADP employment (Nov)
+EVENT;2026.12.03 15:00;USD;US ISM services (Nov)
+EVENT;2026.12.04 13:30;USD;US nonfarm payrolls (Nov)
