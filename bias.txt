@@ -1,5 +1,5 @@
 # Weekly currency bias for NewsBiasEA (demo account only)
-# Week of 2026-11-30 | Generated 2026-11-29 19:20 UTC (weekly rebuild)
+# Week of 2026-11-30 | Reviewed 2026-12-01 06:58 UTC (daily review)
 # Scorecard (-2 weakest .. +2 strongest):
 #   USD +1  Core PCE 3.3% vs 3.2% (25 Nov), December Fed hike almost fully priced, DXY 104.04 (5th weekly gain); December seasonality usually USD-negative; payrolls Fri (~90k)
 #   CHF +1  Swiss CPI above SNB forecast, December seasonality favours CHF (MUFG short USD/CHF)
@@ -8,14 +8,13 @@
 #   GBP  0  GBP/USD 1.3124, steady week
 #   AUD  0  Hot October CPI (4.9%) vs weak jobs, RBA expected to hold 8 Dec, AUD/USD ~0.667 off one-year low
 #   NZD -1  Election uncertainty resolved, but weak jobs and split RBNZ
-#   EUR -1  EUR/USD 1.0935, below 1.10 for the first time since April 2025; ECB December hike is the base case and caps the downside; flash HICP Tue
+#   EUR -1  EUR/USD ~1.089 below its 100-day average; German November inflation eased slightly (reports differ: 2.6-2.8%); ECB December hike still the base case; flash HICP today
 #
 # BIAS;symbol;BUY/SELL/NONE;conviction 1-2;valid until (UTC)
 BIAS;EURUSD;SELL;1;2026.12.04 20:00
 BIAS;USDJPY;NONE;0;2026.12.04 20:00
 #
 # EVENT;time (UTC);currency or ALL;description  (no entries 30 min either side)
-EVENT;2026.11.30 13:00;EUR;Germany flash CPI (Nov)
 EVENT;2026.12.01 10:00;EUR;Eurozone flash HICP (Nov)
 EVENT;2026.12.01 15:00;USD;US ISM manufacturing (Nov) and JOLTS (Oct)
 EVENT;2026.12.02 13:15;USD;US ADP employment (Nov)
