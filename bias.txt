@@ -1,22 +1,20 @@
 # Weekly currency bias for NewsBiasEA (demo account only)
-# Week of 2026-11-30 | Reviewed 2026-12-01 06:58 UTC (daily review)
+# Week of 2026-11-30 | Reviewed 2026-12-02 06:58 UTC (daily review)
 # Scorecard (-2 weakest .. +2 strongest):
-#   USD +1  Core PCE 3.3% vs 3.2% (25 Nov), December Fed hike almost fully priced, DXY 104.04 (5th weekly gain); December seasonality usually USD-negative; payrolls Fri (~90k)
+#   USD +1  ISM manufacturing beat (1 Dec), DXY up to ~104.7 and 10y yield above 5%, December Fed hike near certain; payrolls Fri
 #   CHF +1  Swiss CPI above SNB forecast, December seasonality favours CHF (MUFG short USD/CHF)
 #   JPY +1  Tokyo core inflation fastest in 16 months, BoJ December hike likely, USD/JPY ~159.5 at intervention line
 #   CAD +1  December BoC hike ~85% priced
 #   GBP  0  GBP/USD 1.3124, steady week
 #   AUD  0  Hot October CPI (4.9%) vs weak jobs, RBA expected to hold 8 Dec, AUD/USD ~0.667 off one-year low
 #   NZD -1  Election uncertainty resolved, but weak jobs and split RBNZ
-#   EUR -1  EUR/USD ~1.089 below its 100-day average; German November inflation eased slightly (reports differ: 2.6-2.8%); ECB December hike still the base case; flash HICP today
+#   EUR -1  Eurozone November inflation cooled to 3.7% from 4.0% (1 Dec), easing pressure on the ECB; EUR/USD ~1.09
 #
 # BIAS;symbol;BUY/SELL/NONE;conviction 1-2;valid until (UTC)
 BIAS;EURUSD;SELL;1;2026.12.04 20:00
 BIAS;USDJPY;NONE;0;2026.12.04 20:00
 #
 # EVENT;time (UTC);currency or ALL;description  (no entries 30 min either side)
-EVENT;2026.12.01 10:00;EUR;Eurozone flash HICP (Nov)
-EVENT;2026.12.01 15:00;USD;US ISM manufacturing (Nov) and JOLTS (Oct)
 EVENT;2026.12.02 13:15;USD;US ADP employment (Nov)
 EVENT;2026.12.03 15:00;USD;US ISM services (Nov)
 EVENT;2026.12.04 13:30;USD;US nonfarm payrolls (Nov)
