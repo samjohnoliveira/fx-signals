@@ -1,7 +1,7 @@
 # Weekly currency bias for NewsBiasEA (demo account only)
-# Week of 2026-11-30 | Reviewed 2026-12-03 06:58 UTC (daily review)
+# Week of 2026-11-30 | Reviewed 2026-12-04 06:58 UTC (daily review)
 # Scorecard (-2 weakest .. +2 strongest):
-#   USD +1  ISM manufacturing beat (1 Dec), DXY up to ~104.7 and 10y yield above 5%, December Fed hike near certain; payrolls Fri
+#   USD +1  ISM services 55.8 (3 Dec) and jobless claims 181k, December Fed hike near certain; payrolls today
 #   CHF +1  Swiss CPI above SNB forecast, December seasonality favours CHF (MUFG short USD/CHF)
 #   JPY +1  Tokyo core inflation fastest in 16 months, BoJ December hike likely, USD/JPY ~159.5 at intervention line
 #   CAD +1  December BoC hike ~85% priced
@@ -15,5 +15,4 @@ BIAS;EURUSD;SELL;1;2026.12.04 20:00
 BIAS;USDJPY;NONE;0;2026.12.04 20:00
 #
 # EVENT;time (UTC);currency or ALL;description  (no entries 30 min either side)
-EVENT;2026.12.03 15:00;USD;US ISM services (Nov)
 EVENT;2026.12.04 13:30;USD;US nonfarm payrolls (Nov)
