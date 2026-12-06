@@ -1,18 +1,21 @@
 # Weekly currency bias for NewsBiasEA (demo account only)
-# Week of 2026-11-30 | Reviewed 2026-12-04 06:58 UTC (daily review)
+# Week of 2026-12-07 | Generated 2026-12-06 19:20 UTC (weekly rebuild)
+# No BUY/SELL biases this week: no currency pair has a score gap of 2 in a week of six central bank decisions.
 # Scorecard (-2 weakest .. +2 strongest):
-#   USD +1  ISM services 55.8 (3 Dec) and jobless claims 181k, December Fed hike near certain; payrolls today
-#   CHF +1  Swiss CPI above SNB forecast, December seasonality favours CHF (MUFG short USD/CHF)
-#   JPY +1  Tokyo core inflation fastest in 16 months, BoJ December hike likely, USD/JPY ~159.5 at intervention line
-#   CAD +1  December BoC hike ~85% priced
-#   GBP  0  GBP/USD 1.3124, steady week
-#   AUD  0  Hot October CPI (4.9%) vs weak jobs, RBA expected to hold 8 Dec, AUD/USD ~0.667 off one-year low
-#   NZD -1  Election uncertainty resolved, but weak jobs and split RBNZ
-#   EUR -1  EUR/USD slipped to ~1.083 (3 Dec) after inflation cooled to 3.7%; ECB pressure easing
+#   CAD +1  BoC hike to 2.75% Wed ~92% priced, guidance says more may be needed
+#   JPY +1  BoJ December hike expected, USD/JPY 160.6 with Japan-US agreeing to coordinate: intervention risk very high
+#   USD  0  Payrolls -6k vs +90k, revisions down, wages slowest since 2021; Fed hike Wed fully priced but 2027 hikes trimmed; DXY 104.86 (6th weekly gain)
+#   GBP  0  GBP/USD ~1.299, BoE December hike likely if CPI cooperates, UK GDP Fri
+#   AUD  0  RBA hold Tue fully priced, Bullock has not ruled out more hikes
+#   NZD  0  RBNZ hike to 3.00% Wed ~88% priced, vote split key
+#   CHF  0  SNB hold at 0% Thu
+#   EUR -1  EUR/USD 1.0834 after six-session slide, ECB December hike still the base case, French Senate budget vote Wed
 #
 # BIAS;symbol;BUY/SELL/NONE;conviction 1-2;valid until (UTC)
-BIAS;EURUSD;SELL;1;2026.12.04 20:00
-BIAS;USDJPY;NONE;0;2026.12.04 20:00
+BIAS;USDJPY;NONE;0;2026.12.11 20:00
+BIAS;EURUSD;NONE;0;2026.12.11 20:00
 #
 # EVENT;time (UTC);currency or ALL;description  (no entries 30 min either side)
-EVENT;2026.12.04 13:30;USD;US nonfarm payrolls (Nov)
+EVENT;2026.12.09 19:00;USD;FOMC decision and projections
+EVENT;2026.12.09 19:30;USD;Fed Chair Warsh press conference
+EVENT;2026.12.10 13:30;USD;US CPI (Nov)

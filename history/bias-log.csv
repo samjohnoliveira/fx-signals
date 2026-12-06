@@ -16,4 +16,4 @@ week_start,symbol,bias,conviction,start_price,start_source,end_price,change_pips
 2026-11-16,NZDUSD,SELL,1,0.5526,forexuro.com 13 Nov close,0.5510,16,WIN
 2026-11-23,EURUSD,SELL,1,1.0968,nordfx.com 20 Nov close,1.0935,33,WIN
 2026-11-23,AUDUSD,SELL,1,0.6657,investinglive.com 19 Nov (20 Nov close not found) (downgraded 2026-11-25),0.6670,-13,LOSS
-2026-11-30,EURUSD,SELL,1,1.0935,1trader.com 27 Nov NY close,,,
+2026-11-30,EURUSD,SELL,1,1.0935,1trader.com 27 Nov NY close,1.0834,101,WIN
