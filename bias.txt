@@ -1,10 +1,10 @@
 # Weekly currency bias for NewsBiasEA (demo account only)
-# Week of 2026-12-07 | Generated 2026-12-06 19:20 UTC (weekly rebuild)
+# Week of 2026-12-07 | Reviewed 2026-12-10 06:58 UTC (daily review)
 # No BUY/SELL biases this week: no currency pair has a score gap of 2 in a week of six central bank decisions.
 # Scorecard (-2 weakest .. +2 strongest):
-#   CAD +1  BoC hike to 2.75% Wed ~92% priced, guidance says more may be needed
+#   CAD  0  BoC hiked to 2.75% (9 Dec) but dropped its hint of further hikes, USD/CAD up to ~1.429
 #   JPY +1  BoJ December hike expected, USD/JPY 160.6 with Japan-US agreeing to coordinate: intervention risk very high
-#   USD  0  Payrolls -6k vs +90k, revisions down, wages slowest since 2021; Fed hike Wed fully priced but 2027 hikes trimmed; DXY 104.86 (6th weekly gain)
+#   USD  0  Fed hiked 25bp to 4.00-4.25% unanimously (9 Dec), 2027 median dot 4.6%, but Warsh sounded less urgent and the dollar slipped; CPI today
 #   GBP  0  GBP/USD ~1.299, BoE December hike likely if CPI cooperates, UK GDP Fri
 #   AUD  0  RBA hold Tue fully priced, Bullock has not ruled out more hikes
 #   NZD  0  RBNZ hike to 3.00% Wed ~88% priced, vote split key
@@ -16,6 +16,4 @@ BIAS;USDJPY;NONE;0;2026.12.11 20:00
 BIAS;EURUSD;NONE;0;2026.12.11 20:00
 #
 # EVENT;time (UTC);currency or ALL;description  (no entries 30 min either side)
-EVENT;2026.12.09 19:00;USD;FOMC decision and projections
-EVENT;2026.12.09 19:30;USD;Fed Chair Warsh press conference
 EVENT;2026.12.10 13:30;USD;US CPI (Nov)
