@@ -1,15 +1,15 @@
 # Weekly currency bias for NewsBiasEA (demo account only)
-# Week of 2026-12-14 | Built 2026-12-13 UTC (weekly rebuild)
+# Week of 2026-12-14 | Reviewed 2026-12-15 06:55 UTC (daily review)
 # Dollar up seven to eight straight weeks after the Fed hike and safe-haven buying. ECB, BoE (Thu) and BoJ (Fri) all expected to hike, so conviction is capped at 1.
 # Scorecard (-2 weakest .. +2 strongest):
 #   USD +2  Fed hiked to 4.00-4.25% (9 Dec), safe-haven demand, DXY above 105; PPI Tue, retail sales Wed
 #   CHF  0  no fresh driver after SNB hold
 #   JPY -1  USD/JPY 161.38, up three weeks, but intervention risk and BoJ hike Fri make it two-way
-#   EUR -1  EUR/USD 1.0782, eighth weekly fall, ECB hike to 2.75% Thu fully priced
+#   EUR -1  EUR/USD 21-month low 1.0734 (15 Dec), weak French PMI, ECB hike to 2.75% Thu priced; weekly RSI ~21 oversold
 #   GBP -1  GBP/USD broke 1.2900, flat UK growth; jobs Tue, CPI Wed, BoE hike Thu priced
 #   AUD -1  AUD/USD below 0.6500, multi-month lows
 #   NZD -1  NZD/USD 0.5381 near multi-year lows but held flat on the week; GDP Wed
-#   CAD -1  USD/CAD 1.4379 (+1.0%) on the oil plunge and BoC dropping its hike hint; CPI Mon
+#   CAD -1  Canada CPI 2.4% vs 2.6% expected (14 Dec), case for BoC pause, USD/CAD ~1.443; oil slump
 #
 # BIAS;symbol;BUY/SELL/NONE;conviction 1-2;valid until (UTC)
 BIAS;USDCAD;BUY;1;2026.12.18 20:00
@@ -17,7 +17,6 @@ BIAS;EURUSD;SELL;1;2026.12.18 20:00
 BIAS;USDJPY;NONE;0;2026.12.18 20:00
 #
 # EVENT;time (UTC);currency or ALL;description  (no entries 30 min either side)
-EVENT;2026.12.14 13:30;CAD;Canada CPI
 EVENT;2026.12.15 13:30;USD;US PPI
 EVENT;2026.12.16 13:30;USD;US retail sales
 EVENT;2026.12.17 13:15;EUR;ECB decision
